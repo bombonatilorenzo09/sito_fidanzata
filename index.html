@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miglior Fidanzata Del Mondo</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+
+            background: linear-gradient(
+                135deg,
+                #ff8fd8,
+                #d49cff,
+                #8ec5ff
+            );
+
+            background-size:400% 400%;
+            animation: sfondo 10s ease infinite;
+        }
+
+        @keyframes sfondo{
+            0%{
+                background-position:0% 50%;
+            }
+
+            50%{
+                background-position:100% 50%;
+            }
+
+            100%{
+                background-position:0% 50%;
+            }
+        }
+
+        .container{
+            width:100%;
+            max-width:1000px;
+
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+
+            border-radius:25px;
+            padding:30px 20px;
+
+            text-align:center;
+
+            box-shadow:0 0 25px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:white;
+            font-size:3rem;
+            margin-bottom:35px;
+
+            text-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .foto-container{
+            display:grid;
+            grid-template-columns:repeat(2, 1fr);
+            gap:20px;
+
+            margin-bottom:35px;
+        }
+
+        .foto{
+            width:100%;
+            aspect-ratio:1/1;
+
+            border-radius:20px;
+            overflow:hidden;
+
+            background-color:rgba(255,255,255,0.3);
+
+            border:3px solid white;
+        }
+
+        .foto img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+
+        .testo{
+            color:white;
+            font-size:1.1rem;
+            line-height:1.7;
+
+            background:rgba(255,255,255,0.12);
+
+            padding:25px;
+            border-radius:20px;
+        }
+
+        @media(max-width:700px){
+
+            h1{
+                font-size:2rem;
+            }
+
+            .foto-container{
+                grid-template-columns:1fr;
+            }
+
+            .testo{
+                font-size:1rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>MIGLIOR FIDANZATA DEL MONDO</h1>
+
+        <div class="foto-container">
+
+            <div class="foto">
+                <img src="1.jpeg" alt="">
+            </div>
+
+            <div class="foto">
+                <img src="2.jpeg" alt="">
+            </div>
+
+            <div class="foto">
+                <img src="3.jpeg" alt="">
+            </div>
+
+            <div class="foto">
+                <img src="4.jpeg" alt="">
+            </div>
+
+        </div>
+
+        <div class="testo">
+            Ti amo amorino mio
+        </div>
+
+    </div>
+
+</body>
+</html>
